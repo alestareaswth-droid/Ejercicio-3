@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section>
+        <div class="formulario">
+            <h2>Registro de productos</h2>
+            <h4>Ingrese nombre del producto</h4>
+            <input type="text" name="Nombre" id="nombre">
+            <h4>Ingrese categoría del producto</h4>
+            <input type="text" name="Categoria" id="categoria">
+            <h4>Ingrese precio de compra del producto</h4>
+            <input type="number" name="PrecioCompra" id="precioC">
+            <h4>Ingrese precio de venta del producto</h4>
+            <input type="number" name="PrecioVenta" id="precioV">
+            <h4>Ingrese cantidad en inventario del producto</h4>
+            <input type="text" name="Cantidad" id="cantidad">
+            
+            <p id="mensaje" class="mensaje"> </p>
+            <button class="" id="registrar">Registrar productos</button>
+        </div>
+        <div class="formulario">
+            <h2>RESULTADOS</h2>
+            <h4>Valor total del inventario:</h4>
+            <label id="valorInventario">0</label>
+            <h4>Ganancia potencial del inventario:</h4>
+            <label id="gananciaPotencial">0</label>
+            <h4>Producto de mayor valor:</h4>
+            <label id="mayorValor">NA</label>
+        </div>
+    </section>
+
+    <table>
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Producto</th>
+                <th>Categoría</th>
+                <th>Precio compra</th>
+                <th>Precio venta</th>
+                <th>Cantidad</th>
+                <th>Total</th>
+            </tr>
+        </thead>
+
+        <tbody id="Productos"></tbody>
+    </table>
+
+        <script src="productos.js"></script>
+</body>
+</html>
+
+<!-- Desarrolle un sistema de control de 
+inventario que permita registrar productos
+ingresando nombre, categoría, precio de 
+compra, precio de venta y cantidad 
+disponible. El sistema debe calcular el 
+valor total por producto y la ganancia 
+potencial. Cada producto debe mostrarse 
+en una tabla. Al final, se debe mostrar 
+el valor total del inventario, la ganancia
+total potencial y el producto con mayor 
+valor en inventario. -->
